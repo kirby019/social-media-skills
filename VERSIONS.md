@@ -1,5 +1,12 @@
 # Versions
 
+## 1.1.0 — 2026-05-17
+
+**Instagram Reels**
+- run-remote-control: full video production pipeline — ElevenLabs voice synthesis, HeyGen avatar video, Remotion motion graphics assembly
+
+---
+
 ## 1.0.0 — 2026-04-22
 
 Initial release. 17 skills covering the full content system documented in the MarTech AI newsletter.

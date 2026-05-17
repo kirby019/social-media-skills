@@ -71,6 +71,7 @@ See each skill's `SKILL.md` for trigger phrases, inputs, and dependencies.
 | [gemini-carousel](skills/gemini-carousel/) | Slide-by-slide carousel generator with an approval gate. |
 | [quote-post](skills/quote-post/) | Claude writes the quote, Gemini recreates the image with the quote baked in. |
 | [analytics-dashboard](skills/analytics-dashboard/) | LinkedIn Analytics export to interactive React dashboard plus 5 data-backed recommendations. |
+| [run-remote-control](skills/run-remote-control/) | Run the full automated video pipeline from a Reel script. ElevenLabs voice synthesis, HeyGen avatar video, Remotion motion graphics. Your digital avatar records the video. |
 <!-- SKILLS:END -->
 
 ## Installation
@@ -152,6 +153,7 @@ Once installed, ask Claude to help with content tasks and it will pick the right
 
 ### Instagram Reels
 - `reels-scripting` — Apify + Gemini 2.5 Flash reference analysis, newsletter-aligned script
+- `run-remote-control` — ElevenLabs voice + HeyGen avatar video + Remotion pipeline
 
 ### YouTube
 - `youtube-thumbnail` — title to Gemini thumbnail prompt
@@ -170,12 +172,16 @@ A few skills need external services. Set these environment variables before use:
 |---|---|
 | `APIFY_API_TOKEN` | post-scorer, reels-scripting |
 | `GOOGLE_AI_API_KEY` | reels-scripting (Gemini 2.5 Flash video analysis) |
+| `ELEVENLABS_API_KEY` | run-remote-control (voice synthesis) |
+| `HEYGEN_API_KEY` | run-remote-control (avatar video generation) |
 
 Set them with:
 
 ```bash
 export APIFY_API_TOKEN=your_token
 export GOOGLE_AI_API_KEY=your_key
+export ELEVENLABS_API_KEY=your_key
+export HEYGEN_API_KEY=your_key
 ```
 
 The image generation skills (`gemini-infographic`, `gemini-carousel`, `quote-post`, `youtube-thumbnail`, `profile-optimizer`) output ready-to-paste prompts. You run them in a separate Gemini chat with Create Image enabled. No API key needed.
